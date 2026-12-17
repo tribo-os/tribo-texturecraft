@@ -1,0 +1,7 @@
+{
+  "nome": "Tribo TextureCraft",
+  "versao": "0.7.4",
+  "categoria": "Criação",
+  "descricao": "Pintura de texturas 3D em WebAssembly (Canvas), integrada ao Saci.",
+  "licenca": "MIT OR Apache-2.0"
+}

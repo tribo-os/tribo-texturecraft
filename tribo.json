@@ -1,0 +1,20 @@
+{
+  "nome": "Tribo TextureCraft",
+  "versao": "0.7.4",
+  "categoria": "Criação",
+  "descricao": "Pintura de texturas 3D em WebAssembly (Canvas), integrada ao Saci.",
+  "licenca": "MIT OR Apache-2.0",
+  "schema": 1,
+  "uuid": "db52b1fa-f0a4-5203-8a6e-79b01c083304",
+  "id": "tribo-os--db52b1faf0a452038a6e79b01c083304",
+  "icone": "icon.svg",
+  "entrada": "index.html",
+  "tipo": "web",
+  "modulo": null,
+  "servicos": [],
+  "dependencias": [],
+  "permissoes": [],
+  "mimeTypes": [
+    "image/png"
+  ]
+}
